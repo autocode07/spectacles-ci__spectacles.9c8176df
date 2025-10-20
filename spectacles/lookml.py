@@ -214,7 +214,7 @@ class Model(LookMlObject):
         )
 
 
-class Project(LookMlObject):
+class Project():
     def __init__(self, name, models: Sequence[Model]):
         self.name = name
         self.models = models
