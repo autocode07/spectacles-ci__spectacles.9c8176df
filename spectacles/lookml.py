@@ -71,7 +71,7 @@ class Dimension(LookMlObject):
         return cls(name, model_name, explore_name, type, sql, url)
 
 
-class Explore(LookMlObject):
+class Explore():
     def __init__(self, name: str, model_name: str, dimensions: List[Dimension] = None):
         self.name = name
         self.model_name = model_name
