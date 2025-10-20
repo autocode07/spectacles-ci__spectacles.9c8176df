@@ -9,27 +9,6 @@ class LookMlObject:
 
 
 class Dimension(LookMlObject):
-    def __init__(
-        self,
-        name: str,
-        model_name: str,
-        explore_name: str,
-        type: str,
-        sql: str,
-        url: Optional[str] = None,
-    ):
-        self.name = name
-        self.model_name = model_name
-        self.explore_name = explore_name
-        self.type = type
-        self.sql = sql
-        self.url = url
-        self.queried: bool = False
-        self.error: Optional[SqlError] = None
-        if re.search(r"spectacles\s*:\s*ignore", sql, re.IGNORECASE):
-            self.ignore = True
-        else:
-            self.ignore = False
 
     def __repr__(self):
         return (
