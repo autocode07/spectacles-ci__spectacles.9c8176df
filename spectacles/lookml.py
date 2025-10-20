@@ -200,12 +200,8 @@ class Model(LookMlObject):
 
     @classmethod
     def from_json(cls, json_dict):
-        name = json_dict["name"]
-        project = json_dict["project_name"]
-        explores = [
-            Explore.from_json(d, model_name=name) for d in json_dict["explores"]
-        ]
-        return cls(name, project, explores)
+        """TODO: Implement this function"""
+        pass
 
     @property
     def number_of_errors(self):
