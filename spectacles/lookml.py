@@ -57,9 +57,9 @@ class Dimension(LookMlObject):
     @errored.setter
     def errored(self, value):
         raise AttributeError(
-            "Cannot assign to 'errored' property of a Dimension instance. "
-            "For a dimension to be considered errored, it must have a SqlError "
-            "in its 'error' attribute."
+            "Cannot assign to 'errored' property of an Explore instance. "
+            "An explore is considered errored based on whether any of its "
+            "dimensions have errors."
         )
 
     @classmethod
